@@ -1,0 +1,139 @@
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+h1 {
+    color: white;
+    background-color: #0066cc;
+    text-align: center;
+    padding: 20px;
+}
+
+p {
+    font-size: 18px;
+}
+
+a {
+    color: #0066cc;
+    text-decoration: none;
+    margin: 10px;
+}
+h2 {
+    color: #0066cc;
+}
+
+h3 {
+    color: #333333;
+}
+
+img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+.produse {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.produs {
+    background-color: white;
+    width: 280px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+header {
+    background-color: #0066cc;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    background-color: transparent;
+    margin: 0;
+}
+
+header p {
+    margin: 10px;
+}
+
+nav {
+    background-color: #333333;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 20px;
+    font-size: 18px;
+}
+form {
+    background-color: white;
+    padding: 20px;
+    width: 400px;
+    border-radius: 10px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    background-color: #0066cc;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #004c99;
+}
+.buton {
+    display: inline-block;
+    background-color: #0066cc;
+    color: white;
+    padding: 12px 25px;
+    margin: 15px;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.buton:hover {
+    background-color: #004c99;
+}
+main {
+    text-align: center;
+    padding: 30px;
+}
+
+main p {
+    max-width: 700px;
+    margin: 15px auto;
+    line-height: 1.6;
+}
+
+main ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+main li {
+    display: inline-block;
+    background-color: white;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 10px;
+}

@@ -1,0 +1,9 @@
+LICENȚĂ ȘI TERMENI DE UTILIZARE
+
+Proiect: SportZone
+Autor: SportZone
+Anul: 2026
+
+Toate drepturile asupra conținutului și codului sursă sunt rezervate. 
+Acest proiect este creat în scop educațional. Utilizarea, distribuirea sau 
+modificarea codului este permisă doar cu acordul autorului.
